@@ -8,9 +8,9 @@ This guide explains **how Krikbuzz Live fits together** and **why we chose each 
 
 Phases 0–9 are complete. The public tester is live:
 
-- Web: [https://krikbuzz-web-eight.vercel.app](https://krikbuzz-web-eight.vercel.app)
-- API health: [https://api-production-dfecc57f.up.railway.app/api/health](https://api-production-dfecc57f.up.railway.app/api/health)
-- Demo Match Centre: [https://krikbuzz-web-eight.vercel.app/matches/demo](https://krikbuzz-web-eight.vercel.app/matches/demo)
+- Web: [https://krikbuzz-web-phi.vercel.app](https://krikbuzz-web-phi.vercel.app)
+- API health: [https://api-production-3dfd1791.up.railway.app/api/health](https://api-production-3dfd1791.up.railway.app/api/health)
+- Demo Match Centre: [https://krikbuzz-web-phi.vercel.app/matches/demo](https://krikbuzz-web-phi.vercel.app/matches/demo)
 
 The live tester runs one Railway API instance, one worker, Postgres, and Redis. `AI_PROVIDER=mock` keeps commentary and Ask deterministic. Signed-in fans stream over JWT WebSockets. Guests hydrate public REST snapshots; the local Match Centre polls those snapshots every 2.5s so a private window can keep watching. Full live topology is in [`ARCHITECTURE.md`](../ARCHITECTURE.md) and [`docs/12-live-deployment.md`](../docs/12-live-deployment.md).
 

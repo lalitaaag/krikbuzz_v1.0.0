@@ -10,17 +10,17 @@
 | Check | Status |
 | :--- | :--- |
 | Phases 0–9 / `CHK-01`–`CHK-35` | Complete |
-| Public GitHub repo | [harshbrickred-ctrl/krikbuzz_v1.0.0](https://github.com/harshbrickred-ctrl/krikbuzz_v1.0.0), created `2026-12-26T08:05:15Z` |
-| Live web | [https://krikbuzz-web-eight.vercel.app](https://krikbuzz-web-eight.vercel.app) |
-| Live API | [https://api-production-dfecc57f.up.railway.app/api/health](https://api-production-dfecc57f.up.railway.app/api/health) (`status: ok`, Postgres and Redis up) |
+| Public GitHub repo | [lalitaaag/krikbuzz_v1.0.0](https://github.com/lalitaaag/krikbuzz_v1.0.0) |
+| Live web | [https://krikbuzz-web-phi.vercel.app](https://krikbuzz-web-phi.vercel.app) |
+| Live API | [https://api-production-3dfd1791.up.railway.app/api/health](https://api-production-3dfd1791.up.railway.app/api/health) (`status: ok`, Postgres and Redis up) |
 | Live tester AI | `AI_PROVIDER=mock` |
 | Required REST/WS contract | Unchanged. Extra routes (`/state`, `/scorecard`, `/squad`, `/metrics`, forgot/reset password) stay additive |
 | Ask the Match | Local catalog now includes 21 intents plus brief tool names (`top_scorer`, `run_rate`, `over_runs(n)`, `last_n_balls(k)`, `player_stats(name)`, `refuse`) |
-| Guest viewing | Public REST hydrate works on the live site. Local Match Centre also polls every 2.5s; that poll loop still needs a Vercel deploy |
+| Guest viewing | Public REST hydrate and 2.5s polling work on the live Lalita Vercel site |
 | Forgot password | Works locally with `devResetCode`. The live tester returns the same code when `EXPOSE_DEV_RESET_CODE=true` because Railway has no email delivery |
-| Open gaps | Live Groq, reset email, multi-instance Railway API, guest polling on the currently deployed Vercel build |
+| Open gaps | Live Groq, reset email, multi-instance Railway API |
 
-At the time of this status write, live `demo` had finished (`COMPLETED`, lastSeq `254`). Restart it from `/admin` with **Reset** then **Start** if a judge needs a bowling match. `AUTO_START_DEMO=true` resumes `demo` only while it is not completed.
+The Lalita tester stack is live at the URLs above. `demo` auto-starts while it is not `COMPLETED`. If a judge needs a fresh innings, sign in as admin, open `/admin`, then **Reset** and **Start**.
 
 ---
 
@@ -218,7 +218,7 @@ At the time of this status write, live `demo` had finished (`COMPLETED`, lastSeq
 
 ### Live deployment
 - Vercel hosts `apps/web`. Railway hosts the NestJS API, worker, PostgreSQL, and Redis.
-- Live URLs: `https://krikbuzz-web-eight.vercel.app`, `https://krikbuzz-web-eight.vercel.app/matches/demo`, `https://api-production-dfecc57f.up.railway.app/api/health`.
+- Live URLs: `https://krikbuzz-web-phi.vercel.app`, `https://krikbuzz-web-phi.vercel.app/matches/demo`, `https://api-production-3dfd1791.up.railway.app/api/health`.
 - Tester env: `AI_PROVIDER=mock`, `AUTO_START_DEMO=true` on the worker, CORS locked to the Vercel origin.
 - Runbook: [`docs/12-live-deployment.md`](../docs/12-live-deployment.md). Architecture summary: [`ARCHITECTURE.md`](../ARCHITECTURE.md).
 

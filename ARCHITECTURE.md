@@ -20,9 +20,9 @@ flowchart TB
 
 Live tester URLs:
 
-- Web: `https://krikbuzz-web-eight.vercel.app`
-- API: `https://api-production-dfecc57f.up.railway.app`
-- Demo: `https://krikbuzz-web-eight.vercel.app/matches/demo`
+- Web: `https://krikbuzz-web-phi.vercel.app`
+- API: `https://api-production-3dfd1791.up.railway.app`
+- Demo: `https://krikbuzz-web-phi.vercel.app/matches/demo`
 
 ## Follow one delivery
 

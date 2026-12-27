@@ -19,7 +19,7 @@ flowchart LR
 ## 1. Required production code behavior
 
 - API listen port: Railway injects `PORT`. `parseEnv()` maps `PORT` onto `API_PORT`.
-- CORS: set `CORS_ORIGINS` to the exact Vercel production origin. Current tester origin: `https://krikbuzz-web-eight.vercel.app`. Keep credentialed CORS enabled.
+- CORS: set `CORS_ORIGINS` to the exact Vercel production origin. Current tester origin: `https://krikbuzz-web-phi.vercel.app`. Keep credentialed CORS enabled.
 - Session restore: `GET /api/auth/me` returns `{ user }` for a Bearer JWT so `/admin` and Match Centre survive a page reload.
 - Frontend URLs: Vercel builds fail unless `NEXT_PUBLIC_API_URL` is `https://...` and `NEXT_PUBLIC_WS_URL` is `wss://...`.
 - AI: tester environment uses `AI_PROVIDER=mock`.
@@ -59,13 +59,13 @@ Do not commit real `JWT_SECRET`, database passwords, or Railway tokens.
 | Setting | Value |
 | :--- | :--- |
 | Framework | Next.js |
-| Root Directory | repository root (monorepo) |
-| Install Command | `corepack enable && pnpm install --frozen-lockfile` |
-| Build Command | `pnpm --filter @krikbuzz/shared-types build && pnpm --filter @krikbuzz/api-contracts build && pnpm --filter @krikbuzz/web build` |
-| Output | `apps/web/.next` |
+| Root Directory | `apps/web` |
+| Install Command | `cd ../.. && corepack enable && pnpm install --frozen-lockfile` |
+| Build Command | `cd ../.. && pnpm --filter @krikbuzz/shared-types build && pnpm --filter @krikbuzz/api-contracts build && pnpm --filter @krikbuzz/web build` |
+| Output | `.next` |
 | Node.js | 20.x |
 
-If the Vercel UI Root Directory is set to `apps/web`, enable **Include source files outside of the Root Directory** and prefix install/build with `cd ../..`.
+Enable **Include source files outside of the Root Directory** so the `apps/web` project can install and build the monorepo packages.
 
 ### Vercel variables
 
@@ -103,10 +103,10 @@ Seed is idempotent. It creates:
 
 ## 6. Current live tester URLs
 
-- Web: `https://krikbuzz-web-eight.vercel.app`
-- API: `https://api-production-dfecc57f.up.railway.app`
-- Demo Match Centre: `https://krikbuzz-web-eight.vercel.app/matches/demo`
-- Admin: `https://krikbuzz-web-eight.vercel.app/admin`
+- Web: `https://krikbuzz-web-phi.vercel.app`
+- API: `https://api-production-3dfd1791.up.railway.app`
+- Demo Match Centre: `https://krikbuzz-web-phi.vercel.app/matches/demo`
+- Admin: `https://krikbuzz-web-phi.vercel.app/admin`
 
 ## 7. Tester smoke checklist
 

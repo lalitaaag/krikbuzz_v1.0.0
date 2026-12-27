@@ -2,7 +2,7 @@
 
 Keep this open right before your demo. Each answer has a **30-second crisp response** plus **deep-dive proof** pointing to our actual implementation.
 
-**Current demo URLs:** [live web](https://krikbuzz-web-eight.vercel.app) · [demo Match Centre](https://krikbuzz-web-eight.vercel.app/matches/demo) · [API health](https://api-production-dfecc57f.up.railway.app/api/health). Seeded logins: admin `admin@krikbuzz.live` / `Admin@12345`, fan `fan@krikbuzz.live` / `Fan@12345`. If `demo` is `COMPLETED`, sign in as admin, open `/admin`, **Reset**, then **Start**.
+**Current demo URLs:** [live web](https://krikbuzz-web-phi.vercel.app) · [demo Match Centre](https://krikbuzz-web-phi.vercel.app/matches/demo) · [API health](https://api-production-3dfd1791.up.railway.app/api/health). Seeded logins: admin `admin@krikbuzz.live` / `Admin@12345`, fan `fan@krikbuzz.live` / `Fan@12345`. If `demo` is `COMPLETED`, sign in as admin, open `/admin`, **Reset**, then **Start**.
 
 ---
 

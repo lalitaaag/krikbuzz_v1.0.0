@@ -2,7 +2,7 @@
 
 A real-time, AI-powered live cricket match platform engineered with **zero-gap WebSocket reconnect replay**, **persist-before-broadcast transactional outbox**, **pure domain scoring**, **SQL-grounded Ask the Match**, **fail-closed AI chat moderation**, **over-by-over predictions**, and **horizontal multi-instance Redis Pub/Sub scaling**.
 
-**Live demo:** [https://krikbuzz-web-eight.vercel.app](https://krikbuzz-web-eight.vercel.app) · **Match Centre:** [https://krikbuzz-web-eight.vercel.app/matches/demo](https://krikbuzz-web-eight.vercel.app/matches/demo) · **API health:** [https://api-production-dfecc57f.up.railway.app/api/health](https://api-production-dfecc57f.up.railway.app/api/health) · **Architecture:** [ARCHITECTURE.md](./ARCHITECTURE.md)
+**Live demo:** [https://krikbuzz-web-phi.vercel.app](https://krikbuzz-web-phi.vercel.app) · **Match Centre:** [https://krikbuzz-web-phi.vercel.app/matches/demo](https://krikbuzz-web-phi.vercel.app/matches/demo) · **API health:** [https://api-production-3dfd1791.up.railway.app/api/health](https://api-production-3dfd1791.up.railway.app/api/health) · **Architecture:** [ARCHITECTURE.md](./ARCHITECTURE.md)
 
 Open the live link in a private / incognito window. Guests can watch the score, scorecard, and commentary from public REST snapshots. Sign in for WebSocket streaming, predictions, chat, and Ask the Match.
 
